@@ -1,0 +1,17 @@
+Nocturne
+Copyright 2026 Kyle Cox (Kshot3000)
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE),
+except for the third-party component below, which keeps its own license.
+
+Third-party components
+----------------------
+- js/vendor/qrcode.js — QR Code Generator for JavaScript,
+  Copyright (c) 2009 Kazuhiko Arase, licensed under the MIT license
+  (license header retained in the file). "QR Code" is a registered
+  trademark of DENSO WAVE INCORPORATED.
+
+Cryptography in js/crypto.js uses the browser's built-in WebCrypto API;
+no third-party cryptography library is included. Midnight and Cardano
+names belong to their respective owners; this is an independent
+community project.
